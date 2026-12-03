@@ -17,7 +17,7 @@ The document is sent to the AI Tutor API and deleted from Moodle after the job.
 - The Lumination AI Provider (`aiprovider_lumination`), set up with an AI Tutor API key under **Site administration > AI > AI providers**. It holds the key for all Lumination AI plugins.
 - Teachers need permission to add questions and manage question categories in the question bank.
 
-New AI Tutor accounts get $20 of free credits. Register at https://ai-tutor.ai and create a key at https://ai-tutor.ai/dashboard/api.
+New AI Tutor keys include trial credits. More credits are sold as packs on this plugin's Moodle Marketplace page (https://marketplace.moodle.com/plugins/qbank_lumination) and are added to the AI Tutor account that uses the buyer's email. Register at https://ai-tutor.ai and create a key at https://ai-tutor.ai/dashboard/api.
 
 ## License
 

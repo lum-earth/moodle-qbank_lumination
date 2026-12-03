@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.1.1 (2026-12-03)
+
+- Credits are now sold as packs on the Moodle Marketplace page; messages and docs that pointed to buying credits on ai-tutor.ai now point there.
+
 ## v0.1.0 (2026-10-22)
 
 - First release. A Generate with AI tab in the question bank writes multiple-choice questions from a PDF, DOCX or TXT document.
